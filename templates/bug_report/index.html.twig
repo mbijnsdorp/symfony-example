@@ -1,0 +1,22 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Bug Report{% endblock %}
+
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{ asset('build/assets/bug-report-app.css') }}">
+{% endblock %}
+
+{% block javascripts %}
+    <script>
+        window.bugReportConfig = {{ {
+            apiUrl: path('support.create_bug_report'),
+            mockUser: mockUser,
+            mockContext: mockContext,
+        }|json_encode|raw }};
+    </script>
+    <script type="module" src="{{ asset('build/assets/bug-report-app.js') }}"></script>
+{% endblock %}
+
+{% block body %}
+    <div id="bug-report-app"></div>
+{% endblock %}
