@@ -20,8 +20,6 @@ From the project root:
 docker compose up -d --build
 ```
 
-The app is exposed at `http://localhost:3000`
-
 ### 2. Install PHP dependencies with Composer in Docker
 
 Run Composer inside the `php` container:

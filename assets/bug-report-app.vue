@@ -103,7 +103,7 @@ export default {
                     </label>
 
                     <p v-if="state.successMessage" class="bug-report-feedback is-success">
-                        {{ state.successMessage }} <span v-if="state.reference">Reference: {{ state.reference }}</span>
+                        {{ state.successMessage }}. <span v-if="state.reference">Reference: #{{ state.reference }}</span>
                     </p>
                     <p v-if="state.errorMessage" class="bug-report-feedback is-error">
                         {{ state.errorMessage }}
