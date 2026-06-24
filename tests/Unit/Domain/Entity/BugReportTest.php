@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace App\Tests\Unit\Support\Domain\Entity;
+namespace App\Tests\Unit\Domain\Entity;
 
 
 use App\Support\Domain\Entity\BugReport;

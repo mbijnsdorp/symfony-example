@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace App\Tests\Unit\Support\Application\Service;
+namespace App\Tests\Unit\Application\Service;
 
 use App\Support\Application\Service\RegisterBugReport;
 use App\Support\Domain\Entity\BugReport;
